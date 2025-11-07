@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Temperature Converter</title>
+  <link rel="stylesheet" href="task3.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>🌡️ Temperature Converter</h1>
+
+    <input type="text" id="tempInput" placeholder="Enter temperature" />
+
+    <div class="unit-select">
+      <label><input type="radio" name="unit" value="celsius" checked /> Celsius</label>
+      <label><input type="radio" name="unit" value="fahrenheit" /> Fahrenheit</label>
+      <label><input type="radio" name="unit" value="kelvin" /> Kelvin</label>
+    </div>
+
+    <button onclick="convertTemperature()">Convert</button>
+
+    <div class="result" id="resultDisplay"></div>
+  </div>
+
+  <script src="task3.js"></script>
+</body>
+</html>

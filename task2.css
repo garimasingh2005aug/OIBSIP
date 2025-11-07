@@ -1,0 +1,57 @@
+/* Reset some default styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.6;
+  background:#ffffff;
+  color: #333;
+}
+
+/* Colorful Section Styles */
+.intro-section {
+  background: linear-gradient(to right, #00ffffc7, #00bbff);
+  color: #ffffff;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.about-section,
+.projects-section,
+.resume-section,
+.contact-section {
+  padding: 30px 20px;
+  margin: 20px;
+  border-radius: 10px;
+  background-color: #624be8c7;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Heading Styles */
+h2 {
+  margin-bottom: 15px;
+  color: #444;
+}
+
+/* Resume Link */
+.resume-section a { 
+  color: #2575fc;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* Contact Section */
+.contact-section {
+  background: #99ff7d;
+  color: white;
+  text-align: center;
+}
+
+.contact-section a {
+  color: white;
+  text-decoration: underline;
+}
